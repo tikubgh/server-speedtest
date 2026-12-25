@@ -22,7 +22,13 @@ Alternative loop Python version
 ## VPS server details :
 - curl -sL yabs.sh | bash
 - curl -Lso- bench.sh | bash
+- curl -sL nws.sh | bash
+- curl -s wget.racing/nench.sh | bash
 - curl -sL bench.laset.com | bash
+- wget -qO- https://raw.githubusercontent.com/LemonBench/LemonBench/main/LemonBench.sh | bash -s -- --fast
+- curl -Lso- https://mirrors.viethosting.com/scripts/vh-benchmark.sh | bash
+- wget -qO- https://raw.githubusercontent.com/mgutz/vpsbench/master/vpsbench | bash
+
 
 ## ip address:
 curl -4 ifconfig.me
