@@ -28,6 +28,9 @@ Alternative loop Python version
 - wget -qO- https://raw.githubusercontent.com/LemonBench/LemonBench/main/LemonBench.sh | bash -s -- --fast
 - curl -Lso- https://mirrors.viethosting.com/scripts/vh-benchmark.sh | bash
 - wget -qO- https://raw.githubusercontent.com/mgutz/vpsbench/master/vpsbench | bash
+- curl -sL https://raw.githubusercontent.com/cash602-cmd/vps-bench/main/bench.sh | bash
+- bash <(curl -fsSL https://hosterguide.com/bench.sh)
+- 
 
 
 ## ip address:
