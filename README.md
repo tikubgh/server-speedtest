@@ -30,7 +30,7 @@ Alternative loop Python version
 - wget -qO- https://raw.githubusercontent.com/mgutz/vpsbench/master/vpsbench | bash
 - curl -sL https://raw.githubusercontent.com/cash602-cmd/vps-bench/main/bench.sh | bash
 - bash <(curl -fsSL https://hosterguide.com/bench.sh)
-- 
+- bash <(curl -L -s check.unlock.media) 
 
 
 ## ip address:
